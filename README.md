@@ -82,6 +82,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 1.14.1 | 12 déc. 2026 | Les panneaux du bas montent en glissant à l'ouverture et redescendent en glissant à la fermeture |
 | **1.14** | 12 déc. 2026 | Nouvelle présentation, plus épurée : barre du bas en pilule de verre avec des icônes seules, séance du jour en grand sur l'accueil, listes groupées dans Sport et Réglages (on touche une ligne pour la changer), choix du style sur des mini-images ; Mes règles : « prochaines règles dans X jours » et frise du cycle avec la période fertile |
 | 1.13.3 | 22 nov. 2026 | Captures refaites (dont la date de naissance en colonnes) ; texte « Mes infos » mis à jour |
 | 1.13.2 | 22 nov. 2026 | Les téléphones rechargent les voix corrigées au lieu de garder les anciennes en mémoire |
