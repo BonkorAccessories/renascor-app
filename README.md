@@ -73,7 +73,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 - ⚖️ **Suivi du poids et IMC** : note ton poids quand tu veux, regarde ta courbe évoluer et ton IMC se mettre à jour
 - 🌗 **Thème clair ou sombre** au choix, ou automatique comme ton téléphone
 - 💾 **Sauvegarde et restauration** des données dans un fichier
-- 🎬 **Écran de démarrage animé** aux couleurs du logo, à chaque ouverture (un toucher pour le passer)
+- 🎬 **Écran de démarrage animé** aux couleurs du logo, à chaque ouverture : une étincelle devient un anneau qui compte jusqu'à 30, éclate en lumière, puis le logo apparaît (un toucher pour le passer)
 - ✈️ **Fonctionne hors connexion** une fois installée
 
 ---
@@ -82,6 +82,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **1.15** | 12 déc. 2026 | Nouvel écran de démarrage, choisi sur maquette : une étincelle devient un anneau qui compte jusqu'à 30, éclate en lumière orange, le coureur sort de la lumière, puis l'écran se lève comme un rideau sur l'appli |
 | 1.14.2 | 12 déc. 2026 | Sur iPhone aussi, les panneaux du bas redescendent en glissant au lieu de disparaître d'un coup |
 | 1.14.1 | 12 déc. 2026 | Les panneaux du bas montent en glissant à l'ouverture et redescendent en glissant à la fermeture |
 | **1.14** | 12 déc. 2026 | Nouvelle présentation, plus épurée : barre du bas en pilule de verre avec des icônes seules, séance du jour en grand sur l'accueil, listes groupées dans Sport et Réglages (on touche une ligne pour la changer), choix du style sur des mini-images ; Mes règles : « prochaines règles dans X jours » et frise du cycle avec la période fertile |
