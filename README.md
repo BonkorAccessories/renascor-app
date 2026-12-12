@@ -37,14 +37,14 @@
 
 ## 📱 Les 4 onglets
 
-On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en verre qui flotte au-dessus de la page (l'icône de la page ouverte est pleine). Le titre de chaque onglet reste en haut quand on fait défiler, dans un rectangle du même verre ; un curseur dans Réglages règle la transparence des deux. Sport et Réglages sont rangés en listes : on touche une ligne pour la changer dans un panneau qui monte du bas.
+On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en verre qui flotte au-dessus de la page (l'icône de la page ouverte est pleine). Le titre de chaque onglet reste en haut quand on fait défiler, dans un rectangle du même verre ; les panneaux qui montent du bas sont du même verre, et un curseur dans Réglages règle la transparence des trois. Sport et Réglages sont rangés en listes : on touche une ligne pour la changer dans un panneau qui monte du bas.
 
 | Onglet | Description |
 |---|---|
 | 🔥 **Défis** | **Mon programme** en haut (plusieurs défis dans un même planning en couleurs), tes séances perso, puis les 9 défis seuls (Perte de poids, Musculation, Prise de masse, Abdos, Fessiers, Corps entier, Jambes, Bras, Dos), chacun en 3 niveaux. Grille des 30 jours avec les jours faits, les jours de repos et le jour à faire. |
 | 📊 **Progression** | Jours d'affilée, nombre de séances, minutes et calories estimées, calendrier du mois avec un point de couleur par défi (touche un jour pour voir ses séances, son poids et le total de la semaine, ou supprimer une séance), suivi du poids avec sa courbe et ton IMC, et pour les femmes la carte **Mes règles** (début et fin, prochaines règles, ovulation, effet sur le poids). |
 | 🏋️ **Sport** | Ton objectif (modifiable à tout moment), ton matériel, la durée du repos, la voix du coach (femme, homme ou voix du téléphone) et les bips pendant la séance, le rappel quotidien dans ton agenda et tes infos (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille). |
-| ⚙️ **Réglages** | Les réglages de l'app : thème (auto, clair ou sombre), style complet de l'app choisi sur des mini-images (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), transparence du verre de la barre du bas et du titre (curseur), langue, sauvegarde et restauration de tes données, numéro de version tout en bas. |
+| ⚙️ **Réglages** | Les réglages de l'app : thème (auto, clair ou sombre), style complet de l'app choisi sur des mini-images (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), transparence du verre de la barre du bas, du titre et des panneaux (curseur), langue, sauvegarde et restauration de tes données, numéro de version tout en bas. |
 
 ---
 
@@ -82,6 +82,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 1.16.2 | 12 déc. 2026 | Les panneaux qui montent du bas sont aussi en verre, réglés par le même curseur de transparence que la barre et le titre |
 | 1.16.1 | 12 déc. 2026 | Le titre des 4 onglets reste en haut quand on fait défiler, dans un rectangle en verre réglé par le même curseur que la barre du bas ; curseur « Transparence » avec « Opaque » et « Transparent » aux deux bouts |
 | **1.16** | 12 déc. 2026 | Curseur « Transparence de la barre » dans Réglages → Apparence (de 10 à 90 %, la barre du bas change en direct), validé sur maquette |
 | 1.15.2 | 12 déc. 2026 | Style Nuit OLED : néon bleu des titres plus marqué |
