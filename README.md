@@ -43,7 +43,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 |---|---|
 | 🔥 **Défis** | **Mon programme** en haut (plusieurs défis dans un même planning en couleurs), tes séances perso, puis les 9 défis seuls (Perte de poids, Musculation, Prise de masse, Abdos, Fessiers, Corps entier, Jambes, Bras, Dos), chacun en 3 niveaux. Grille des 30 jours avec les jours faits, les jours de repos et le jour à faire. |
 | 📊 **Progression** | Jours d'affilée, nombre de séances, minutes et calories estimées, calendrier du mois avec un point de couleur par défi (touche un jour pour voir ses séances, son poids et le total de la semaine, ou supprimer une séance), suivi du poids avec sa courbe et ton IMC, et pour les femmes la carte **Mes règles** (début et fin, prochaines règles, ovulation, effet sur le poids). |
-| 🏋️ **Sport** | Ton objectif (modifiable à tout moment), ton matériel, la durée du repos, la voix du coach (femme, homme ou voix du téléphone) et les bips pendant la séance, le rappel quotidien dans ton agenda et tes infos (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille). |
+| 🏋️ **Sport** | Ton objectif (modifiable à tout moment), ton matériel, la durée du repos, la voix du coach (femme, homme ou voix du téléphone) et les bips pendant la séance, le rappel dans ton agenda (jours de sport seulement, jusqu'à la fin du défi) et tes infos (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille). |
 | ⚙️ **Réglages** | Les réglages de l'app : thème (auto, clair ou sombre), style complet de l'app choisi sur des mini-images (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), transparence du verre de la barre du bas, du titre et des panneaux (curseur), langue, sauvegarde et restauration de tes données, numéro de version tout en bas. |
 
 ---
@@ -67,7 +67,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 - 🔊 **Voix et bips** pour suivre la séance sans regarder l'écran (activables dans Sport)
 - 💡 **L'écran reste allumé** pendant la séance
 - ▶️ **Reprendre une séance coupée** (appel, appli fermée) là où tu t'étais arrêté
-- 📅 **Rappel quotidien** ajouté à l'agenda de ton téléphone, à l'heure de ton choix, avec le lien pour ouvrir l'app
+- 📅 **Rappel** ajouté à l'agenda de ton téléphone, à l'heure de ton choix, chaque jour de sport jusqu'à la fin du défi (pas les jours de repos), avec le lien pour ouvrir l'app
 - 📸 **Partage ta réussite** : une image « Jour 12/30 » avec tes stats, prête pour WhatsApp, Instagram ou TikTok
 - 🗓️ **Calendrier et série** de jours d'affilée pour garder la motivation
 - ⚖️ **Suivi du poids et IMC** : note ton poids quand tu veux, regarde ta courbe évoluer et ton IMC se mettre à jour
@@ -82,6 +82,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 1.16.4 | 12 déc. 2026 | Rappel d'agenda : seulement les jours de sport (pas les jours de repos), et il s'arrête tout seul à la fin du défi |
 | 1.16.3 | 12 déc. 2026 | Vraie voix de femme pour le coach en turc (avant, c'était la voix d'homme pour les deux) ; langues rangées par ordre alphabétique |
 | 1.16.2 | 12 déc. 2026 | Les panneaux qui montent du bas sont aussi en verre, réglés par le même curseur de transparence que la barre et le titre |
 | 1.16.1 | 12 déc. 2026 | Le titre des 4 onglets reste en haut quand on fait défiler, dans un rectangle en verre réglé par le même curseur que la barre du bas ; curseur « Transparence » avec « Opaque » et « Transparent » aux deux bouts |
