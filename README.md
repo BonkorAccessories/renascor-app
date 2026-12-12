@@ -82,6 +82,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 1.15.2 | 12 déc. 2026 | Style Nuit OLED : néon bleu des titres plus marqué |
 | 1.15.1 | 12 déc. 2026 | Style Nuit OLED : les grands titres brillent en néon bleu (comme le néon rose du style Miami) |
 | **1.15** | 12 déc. 2026 | Nouvel écran de démarrage, choisi sur maquette : une étincelle devient un anneau qui compte jusqu'à 30, éclate en lumière orange, le coureur sort de la lumière, puis l'écran se lève comme un rideau sur l'appli |
 | 1.14.2 | 12 déc. 2026 | Sur iPhone aussi, les panneaux du bas redescendent en glissant au lieu de disparaître d'un coup |
