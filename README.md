@@ -10,22 +10,22 @@
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/1-defis.png" alt="Écran Défis : la carte Mon programme avec la prochaine séance, puis les défis seuls avec leur niveau" width="240"><br><b>Les défis</b></td>
+    <td align="center"><img src="screenshots/1-defis.png" alt="Écran Défis : la séance du jour du programme en grand avec le bouton Continuer, puis Mes séances et les défis seuls en liste, et la barre du bas en verre" width="240"><br><b>Les défis</b></td>
     <td align="center"><img src="screenshots/2-grille-30-jours.png" alt="Grille des 30 jours du défi Abdos : jours faits en vert, jours de repos avec une lune, jour du moment entouré" width="240"><br><b>Les 30 jours</b></td>
     <td align="center"><img src="screenshots/3-seance-du-jour.png" alt="Aperçu de la séance du jour : liste des exercices avec leur durée ou leur nombre de répétitions" width="240"><br><b>La séance du jour</b></td>
   </tr>
   <tr>
     <td align="center"><img src="screenshots/4-minuterie.png" alt="Séance en cours : démonstration de l'exercice, minuterie ronde, boutons pause, précédent et suivant" width="240"><br><b>La minuterie</b></td>
     <td align="center"><img src="screenshots/5-progression.png" alt="Écran Progression : jours d'affilée, nombre de séances, minutes et calendrier du mois" width="240"><br><b>La progression</b></td>
-    <td align="center"><img src="screenshots/6-poids.png" alt="Suivi du poids : saisie du poids du jour, dernier poids, évolution et courbe" width="240"><br><b>Le poids</b></td>
+    <td align="center"><img src="screenshots/6-poids.png" alt="Suivi du poids : dernier poids en grand, évolution, courbe et bouton Noter mon poids" width="240"><br><b>Le poids</b></td>
   </tr>
   <tr>
     <td align="center"><img src="screenshots/7-programme.png" alt="Mon programme : légende des couleurs, défi prioritaire et planning de 30 jours où chaque jour a la couleur et l'initiale de son défi" width="240"><br><b>Mon programme</b></td>
     <td align="center"><img src="screenshots/8-creer-programme.png" alt="Création du programme : choix du défi prioritaire et semaine type en couleurs" width="240"><br><b>Créer son programme</b></td>
-    <td align="center"><img src="screenshots/9-regles.png" alt="Carte Mes règles : bouton Début de mes règles, prochaines règles et ovulation prévues, effet des règles sur le poids" width="240"><br><b>Mes règles</b></td>
+    <td align="center"><img src="screenshots/9-regles.png" alt="Carte Mes règles : prochaines règles dans combien de jours, frise du cycle avec la période fertile et l'ovulation, bouton Début de mes règles, effet des règles sur le poids" width="240"><br><b>Mes règles</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/10-naissance.png" alt="Mes infos : date de naissance choisie en faisant défiler 3 colonnes (jour, mois, année), sexe et taille" width="240"><br><b>Date de naissance</b></td>
+    <td align="center"><img src="screenshots/10-naissance.png" alt="Panneau Mes infos : date de naissance choisie en faisant défiler 3 colonnes (jour, mois, année), sexe et taille" width="240"><br><b>Date de naissance</b></td>
     <td></td>
     <td></td>
   </tr>
@@ -37,12 +37,14 @@
 
 ## 📱 Les 4 onglets
 
+On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en verre qui flotte au-dessus de la page (l'icône de la page ouverte est pleine). Sport et Réglages sont rangés en listes : on touche une ligne pour la changer dans un panneau qui monte du bas.
+
 | Onglet | Description |
 |---|---|
 | 🔥 **Défis** | **Mon programme** en haut (plusieurs défis dans un même planning en couleurs), tes séances perso, puis les 9 défis seuls (Perte de poids, Musculation, Prise de masse, Abdos, Fessiers, Corps entier, Jambes, Bras, Dos), chacun en 3 niveaux. Grille des 30 jours avec les jours faits, les jours de repos et le jour à faire. |
 | 📊 **Progression** | Jours d'affilée, nombre de séances, minutes et calories estimées, calendrier du mois avec un point de couleur par défi (touche un jour pour voir ses séances, son poids et le total de la semaine, ou supprimer une séance), suivi du poids avec sa courbe et ton IMC, et pour les femmes la carte **Mes règles** (début et fin, prochaines règles, ovulation, effet sur le poids). |
 | 🏋️ **Sport** | Ton objectif (modifiable à tout moment), ton matériel, la durée du repos, la voix du coach (femme, homme ou voix du téléphone) et les bips pendant la séance, le rappel quotidien dans ton agenda et tes infos (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille). |
-| ⚙️ **Réglages** | Les réglages de l'app : langue, thème (auto, clair ou sombre), style complet de l'app (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), sauvegarde et restauration de tes données, numéro de version tout en bas. |
+| ⚙️ **Réglages** | Les réglages de l'app : thème (auto, clair ou sombre), style complet de l'app choisi sur des mini-images (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), langue, sauvegarde et restauration de tes données, numéro de version tout en bas. |
 
 ---
 
@@ -62,7 +64,7 @@
 - 🔁 **Remplacer un exercice** par une variante plus facile ou plus dure
 - 🧘 **Étirements** à la fin de chaque séance
 - 🙂 **« C'était comment ? »** après la séance : la suite s'adapte si c'était trop facile ou trop dur
-- 🔊 **Voix et bips** pour suivre la séance sans regarder l'écran (activables dans Réglages)
+- 🔊 **Voix et bips** pour suivre la séance sans regarder l'écran (activables dans Sport)
 - 💡 **L'écran reste allumé** pendant la séance
 - ▶️ **Reprendre une séance coupée** (appel, appli fermée) là où tu t'étais arrêté
 - 📅 **Rappel quotidien** ajouté à l'agenda de ton téléphone, à l'heure de ton choix, avec le lien pour ouvrir l'app
@@ -80,6 +82,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **1.14** | 12 déc. 2026 | Nouvelle présentation, plus épurée : barre du bas en pilule de verre avec des icônes seules, séance du jour en grand sur l'accueil, listes groupées dans Sport et Réglages (on touche une ligne pour la changer), choix du style sur des mini-images ; Mes règles : « prochaines règles dans X jours » et frise du cycle avec la période fertile |
 | 1.13.3 | 22 nov. 2026 | Captures refaites (dont la date de naissance en colonnes) ; texte « Mes infos » mis à jour |
 | 1.13.2 | 22 nov. 2026 | Les téléphones rechargent les voix corrigées au lieu de garder les anciennes en mémoire |
 | 1.13.1 | 22 nov. 2026 | Voix du coach corrigées : plus de sons en trop, et les noms d'exercices anglais (Jumping jacks, Squat, Plank…) prononcés comme dans chaque langue |
