@@ -50,7 +50,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 ## ✨ Fonctionnalités principales
 
-- 🌍 **9 langues** : français, anglais, allemand, espagnol, portugais, italien, néerlandais, polonais, turc (choisie au premier lancement, modifiable dans Réglages)
+- 🌍 **9 langues** : allemand, anglais, espagnol, français, italien, néerlandais, polonais, portugais, turc (choisie au premier lancement, modifiable dans Réglages)
 - 🏋️ **9 défis de 30 jours** : Perte de poids, Musculation, Prise de masse, Abdos, Fessiers, Corps entier, Jambes, Bras, Dos, chacun en niveau débutant, intermédiaire ou avancé
 - 🗓️ **Mon programme** : combine 2 ou 3 défis ; l'appli construit un planning de 30 jours d'après ton objectif et donne le plus de jours au défi qui compte le plus pour toi. Chaque défi a sa couleur et son initiale sur le calendrier
 - 📆 **De 2 à 6 jours de sport par semaine** au choix : l'appli te dit si c'est peu, idéal ou beaucoup pour ton objectif, et pourquoi
@@ -82,6 +82,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 1.16.3 | 12 déc. 2026 | Vraie voix de femme pour le coach en turc (avant, c'était la voix d'homme pour les deux) ; langues rangées par ordre alphabétique |
 | 1.16.2 | 12 déc. 2026 | Les panneaux qui montent du bas sont aussi en verre, réglés par le même curseur de transparence que la barre et le titre |
 | 1.16.1 | 12 déc. 2026 | Le titre des 4 onglets reste en haut quand on fait défiler, dans un rectangle en verre réglé par le même curseur que la barre du bas ; curseur « Transparence » avec « Opaque » et « Transparent » aux deux bouts |
 | **1.16** | 12 déc. 2026 | Curseur « Transparence de la barre » dans Réglages → Apparence (de 10 à 90 %, la barre du bas change en direct), validé sur maquette |
