@@ -35,15 +35,16 @@
 
 ---
 
-## 📱 Les 4 onglets
+## 📱 Les 5 onglets
 
-On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en verre qui flotte au-dessus de la page (l'icône de la page ouverte est pleine). Le titre de chaque onglet reste en haut quand on fait défiler, dans un rectangle du même verre ; les panneaux qui montent du bas sont du même verre, et un curseur dans Réglages règle la transparence des trois. Sport et Réglages sont rangés en listes : on touche une ligne pour la changer dans un panneau qui monte du bas.
+On passe de l'un à l'autre avec la barre du bas : 5 icônes sur une pilule en verre qui flotte au-dessus de la page (l'icône de la page ouverte est pleine). Le titre de chaque onglet reste en haut quand on fait défiler, dans un rectangle du même verre ; les panneaux qui montent du bas sont du même verre, et un curseur dans Réglages règle la transparence des trois. Sport et Réglages sont rangés en listes : on touche une ligne pour la changer dans un panneau qui monte du bas.
 
 | Onglet | Description |
 |---|---|
 | 🔥 **Défis** | **Mon programme** en haut (plusieurs défis dans un même planning en couleurs), tes séances perso, puis les 9 défis seuls (Perte de poids, Musculation, Prise de masse, Abdos, Fessiers, Corps entier, Jambes, Bras, Dos), chacun en 3 niveaux. Grille des 30 jours avec les jours faits, les jours de repos et le jour à faire. |
 | 📊 **Progression** | Jours d'affilée, nombre de séances, minutes et calories estimées, calendrier du mois avec un point de couleur par défi (touche un jour pour voir ses séances, son poids et le total de la semaine, ou supprimer une séance), suivi du poids avec sa courbe et ton IMC, et pour les femmes la carte **Mes règles** (début et fin, prochaines règles, ovulation, effet sur le poids). |
-| 🏋️ **Sport** | Ton objectif (modifiable à tout moment), ton matériel, la durée du repos, la voix du coach (femme, homme ou voix du téléphone) et les bips pendant la séance, le rappel dans ton agenda (jours de sport seulement, jusqu'à la fin du défi) et tes infos (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille). |
+| 🏋️ **Sport** | Ton objectif (modifiable à tout moment), ton matériel, la durée du repos, la voix du coach (femme, homme ou voix du téléphone) et les bips pendant la séance, le rappel dans ton agenda (jours de sport seulement, jusqu'à la fin du défi) et tes infos (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille ; « J'ai mal à… »). |
+| 🥗 **Nutrition** | Tes calories du jour selon ton objectif et le rythme choisi (perdre, garder ou prendre du poids), ta journée (assis, debout, physique) et les calories de tes séances ; tes repas (matin, midi, soir, collation) avec protéines, glucides et lipides, à choisir dans une liste de plus de 3 000 aliments. |
 | ⚙️ **Réglages** | Les réglages de l'app : thème (auto, clair ou sombre), style complet de l'app choisi sur des mini-images (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), transparence du verre de la barre du bas, du titre et des panneaux (curseur), langue, sauvegarde et restauration de tes données, numéro de version tout en bas. |
 
 ---
@@ -55,6 +56,8 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 - 🗓️ **Mon programme** : combine 2 ou 3 défis ; l'appli construit un planning de 30 jours d'après ton objectif et donne le plus de jours au défi qui compte le plus pour toi. Chaque défi a sa couleur et son initiale sur le calendrier
 - 📆 **De 2 à 6 jours de sport par semaine** au choix : l'appli te dit si c'est peu, idéal ou beaucoup pour ton objectif, et pourquoi
 - 🏠 **Ton matériel compte** : avec des haltères, une corde à sauter, un tapis de course ou un vélo d'appartement, les exercices s'adaptent (et tu peux toujours revenir à la version sans matériel)
+- 🩹 **J'ai mal à…** : genou, dos, épaule, poignet, cheville ou nuque ? Les exercices et les étirements qui forcent dessus sont remplacés tout seuls par une version douce (10 exercices doux en plus), et tu peux toujours revenir à l'exercice prévu
+- 🥗 **Ma nutrition** : combien manger par jour pour ton objectif, et tes repas notés en quelques touchers grâce à une liste de plus de 3 000 aliments (calories, protéines, glucides, lipides)
 - ✍️ **Mes séances** : crée ta propre séance en choisissant tes exercices, ton ordre et ton niveau
 - 🎯 **Objectif modifiable** à tout moment : le défi prioritaire et la suite du planning s'adaptent, les jours déjà faits restent
 - 📈 **Difficulté qui monte en douceur** jour après jour, avec un jour de repos tous les 4 jours
@@ -82,6 +85,8 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **1.18** | 16 déc. 2026 | Nouvel onglet **Nutrition** : calories du jour selon ton objectif et ton rythme, repas de la journée avec protéines, glucides et lipides, plus de 3 000 aliments (noms en français, anglais et turc ; les autres langues arrivent, en attendant les noms sont en anglais) |
+| 1.17 | 15 déc. 2026 | « J'ai mal à… » : coche où tu as mal (dans le questionnaire ou dans Sport), les exercices et étirements qui forcent dessus sont remplacés par une version douce ; 10 nouveaux exercices doux, avec leur dessin et la voix du coach |
 | 1.16.4 | 12 déc. 2026 | Rappel d'agenda : seulement les jours de sport (pas les jours de repos), et il s'arrête tout seul à la fin du défi |
 | 1.16.3 | 12 déc. 2026 | Vraie voix de femme pour le coach en turc (avant, c'était la voix d'homme pour les deux) ; langues rangées par ordre alphabétique |
 | 1.16.2 | 12 déc. 2026 | Les panneaux qui montent du bas sont aussi en verre, réglés par le même curseur de transparence que la barre et le titre |
@@ -118,6 +123,8 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 | **1.0** | 14 nov. 2026 | Première version : 3 défis en 3 niveaux, séance guidée, étirements, variantes, ressenti, rappel quotidien, sauvegarde |
 
 Le numéro de version s'affiche tout en bas de l'onglet **Réglages**.
+
+🥗 Valeurs nutritionnelles : Anses. 2025. Table de composition nutritionnelle des aliments Ciqual (Licence Ouverte). Noms des aliments traduits par Renascor.
 
 ---
 
