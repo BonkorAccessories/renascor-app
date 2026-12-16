@@ -35,23 +35,22 @@
 
 ---
 
-## 📱 Les 5 onglets
+## 📱 Les 4 onglets
 
-On passe de l'un à l'autre avec la barre du bas : 5 icônes sur une pilule en verre qui flotte au-dessus de la page (l'icône de la page ouverte est pleine). Le titre de chaque onglet reste en haut quand on fait défiler, dans un rectangle du même verre ; les panneaux qui montent du bas sont du même verre, et un curseur dans Réglages règle la transparence des trois. Sport et Réglages sont rangés en listes : on touche une ligne pour la changer dans un panneau qui monte du bas.
+On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en verre qui flotte au-dessus de la page (l'icône de la page ouverte est pleine). Le titre de chaque onglet reste en haut quand on fait défiler, dans un rectangle du même verre ; les panneaux qui montent du bas sont du même verre, et un curseur dans Paramètres règle la transparence des trois. Paramètres est rangé en listes : on touche une ligne pour la changer dans un panneau qui monte du bas.
 
 | Onglet | Description |
 |---|---|
-| 🔥 **Défis** | **Mon programme** en haut (plusieurs défis dans un même planning en couleurs), tes séances perso, puis les 9 défis seuls (Perte de poids, Musculation, Prise de masse, Abdos, Fessiers, Corps entier, Jambes, Bras, Dos), chacun en 3 niveaux. Grille des 30 jours avec les jours faits, les jours de repos et le jour à faire. |
-| 📊 **Progression** | Jours d'affilée, nombre de séances, minutes et calories estimées, calendrier du mois avec un point de couleur par défi (touche un jour pour voir ses séances, son poids et le total de la semaine, ou supprimer une séance), suivi du poids avec sa courbe et ton IMC, et pour les femmes la carte **Mes règles** (début et fin, prochaines règles, ovulation, effet sur le poids). |
-| 🏋️ **Sport** | Ton objectif (modifiable à tout moment), ton matériel, la durée du repos, la voix du coach (femme, homme ou voix du téléphone) et les bips pendant la séance, le rappel dans ton agenda (jours de sport seulement, jusqu'à la fin du défi) et tes infos (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille ; « J'ai mal à… »). |
+| 🔥 **Défis** | **J'ai mal à…** tout en haut (les exercices qui forcent sur la zone sont remplacés par une version douce), **Mon programme** (plusieurs défis dans un même planning en couleurs), tes séances perso, puis les 9 défis seuls (Perte de poids, Musculation, Prise de masse, Abdos, Fessiers, Corps entier, Jambes, Bras, Dos), chacun en 3 niveaux. Grille des 30 jours avec les jours faits, les jours de repos et le jour à faire. |
+| 📊 **Progrès** | Jours d'affilée, nombre de séances, minutes et calories estimées, calendrier du mois avec un point de couleur par défi (touche un jour pour voir ses séances, son poids et le total de la semaine, ou supprimer une séance), suivi du poids avec sa courbe et ton IMC, et pour les femmes la carte **Mes règles** (début et fin, prochaines règles, ovulation, effet sur le poids). |
 | 🥗 **Nutrition** | Tes calories du jour selon ton objectif et le rythme choisi (perdre, garder ou prendre du poids), ta journée (assis, debout, physique) et les calories de tes séances ; tes repas (matin, midi, soir, collation) avec protéines, glucides et lipides, à choisir dans une liste de plus de 3 000 aliments. |
-| ⚙️ **Réglages** | Les réglages de l'app : thème (auto, clair ou sombre), style complet de l'app choisi sur des mini-images (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), transparence du verre de la barre du bas, du titre et des panneaux (curseur), langue, sauvegarde et restauration de tes données, numéro de version tout en bas. |
+| ⚙️ **Paramètres** | **Mes infos** (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille), **Ma séance** (ton objectif, ton matériel, la durée du repos, la voix du coach : femme, homme ou voix du téléphone, les bips), le rappel dans ton agenda (jours de sport seulement, jusqu'à la fin du défi), puis l'apparence : thème (auto, clair ou sombre), style complet de l'app choisi sur des mini-images (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), transparence du verre de la barre du bas, du titre et des panneaux (curseur), langue, sauvegarde et restauration de tes données, numéro de version tout en bas. |
 
 ---
 
 ## ✨ Fonctionnalités principales
 
-- 🌍 **9 langues** : allemand, anglais, espagnol, français, italien, néerlandais, polonais, portugais, turc (choisie au premier lancement, modifiable dans Réglages)
+- 🌍 **9 langues** : allemand, anglais, espagnol, français, italien, néerlandais, polonais, portugais, turc (choisie au premier lancement, modifiable dans Paramètres)
 - 🏋️ **9 défis de 30 jours** : Perte de poids, Musculation, Prise de masse, Abdos, Fessiers, Corps entier, Jambes, Bras, Dos, chacun en niveau débutant, intermédiaire ou avancé
 - 🗓️ **Mon programme** : combine 2 ou 3 défis ; l'appli construit un planning de 30 jours d'après ton objectif et donne le plus de jours au défi qui compte le plus pour toi. Chaque défi a sa couleur et son initiale sur le calendrier
 - 📆 **De 2 à 6 jours de sport par semaine** au choix : l'appli te dit si c'est peu, idéal ou beaucoup pour ton objectif, et pourquoi
@@ -85,6 +84,7 @@ On passe de l'un à l'autre avec la barre du bas : 5 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **1.19** | 17 déc. 2026 | Onglets rangés, validé sur maquette : 4 onglets au lieu de 5 (Défis, Progrès, Nutrition, Paramètres) ; Sport et Réglages réunis dans **Paramètres** (Mes infos, Ma séance, rappel, apparence, données) ; « J'ai mal à… » monte en haut de Défis |
 | 1.18.2 | 17 déc. 2026 | Le cercle à cocher des poids est bien rond (il était en ovale) et se colore quand tu le coches |
 | 1.18.1 | 17 déc. 2026 | Noms des aliments aussi en allemand, espagnol, italien et portugais (néerlandais et polonais arrivent) ; pour effacer un aliment, un poids, une séance ou des règles : bouton « Sélectionner », tu coches, puis « Supprimer » (fini les petites croix) |
 | **1.18** | 16 déc. 2026 | Nouvel onglet **Nutrition** : calories du jour selon ton objectif et ton rythme, repas de la journée avec protéines, glucides et lipides, plus de 3 000 aliments (noms en français, anglais et turc ; les autres langues arrivent, en attendant les noms sont en anglais) |
