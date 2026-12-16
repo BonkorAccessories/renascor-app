@@ -85,6 +85,7 @@ On passe de l'un à l'autre avec la barre du bas : 5 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 1.18.2 | 17 déc. 2026 | Le cercle à cocher des poids est bien rond (il était en ovale) et se colore quand tu le coches |
 | 1.18.1 | 17 déc. 2026 | Noms des aliments aussi en allemand, espagnol, italien et portugais (néerlandais et polonais arrivent) ; pour effacer un aliment, un poids, une séance ou des règles : bouton « Sélectionner », tu coches, puis « Supprimer » (fini les petites croix) |
 | **1.18** | 16 déc. 2026 | Nouvel onglet **Nutrition** : calories du jour selon ton objectif et ton rythme, repas de la journée avec protéines, glucides et lipides, plus de 3 000 aliments (noms en français, anglais et turc ; les autres langues arrivent, en attendant les noms sont en anglais) |
 | 1.17 | 15 déc. 2026 | « J'ai mal à… » : coche où tu as mal (dans le questionnaire ou dans Sport), les exercices et étirements qui forcent dessus sont remplacés par une version douce ; 10 nouveaux exercices doux, avec leur dessin et la voix du coach |
