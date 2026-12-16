@@ -84,6 +84,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 1.19.1 | 17 déc. 2026 | Dans Paramètres → Ma séance, les bips passent avant la voix du coach |
 | **1.19** | 17 déc. 2026 | Onglets rangés, validé sur maquette : 4 onglets au lieu de 5 (Défis, Progrès, Nutrition, Paramètres) ; Sport et Réglages réunis dans **Paramètres** (Mes infos, Ma séance, rappel, apparence, données) ; « J'ai mal à… » monte en haut de Défis |
 | 1.18.2 | 17 déc. 2026 | Le cercle à cocher des poids est bien rond (il était en ovale) et se colore quand tu le coches |
 | 1.18.1 | 17 déc. 2026 | Noms des aliments aussi en allemand, espagnol, italien et portugais (néerlandais et polonais arrivent) ; pour effacer un aliment, un poids, une séance ou des règles : bouton « Sélectionner », tu coches, puis « Supprimer » (fini les petites croix) |
