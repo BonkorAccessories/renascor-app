@@ -85,6 +85,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 1.21.3 | 26 déc. 2026 | Noms des aliments aussi en polonais : les 9 langues sont complètes |
 | 1.21.2 | 26 déc. 2026 | Noms des aliments aussi en néerlandais (il ne reste que le polonais) |
 | 1.21.1 | 26 déc. 2026 | La règle de l'IMC est aussi dans le rapport PDF, sous la courbe du poids |
 | **1.21** | 26 déc. 2026 | **Règle de l'IMC** dans Progrès, validée sur maquette : bande en dégradé, bulle sur ta valeur et légende des zones, avec « Obésité morbide » à partir de 40 ; dans les 9 langues |
