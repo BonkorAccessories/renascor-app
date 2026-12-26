@@ -85,6 +85,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **1.21** | 26 déc. 2026 | **Règle de l'IMC** dans Progrès, validée sur maquette : bande en dégradé, bulle sur ta valeur et légende des zones, avec « Obésité morbide » à partir de 40 ; dans les 9 langues |
 | **1.20** | 17 déc. 2026 | **Rapport PDF** dans Paramètres → Mes données, validé sur maquette : période au choix et 8 blocs à cocher (retenus pour la prochaine fois) ; fabriqué sur le téléphone, sans serveur, dans les 9 langues |
 | 1.19.1 | 17 déc. 2026 | Dans Paramètres → Ma séance, les bips passent avant la voix du coach |
 | **1.19** | 17 déc. 2026 | Onglets rangés, validé sur maquette : 4 onglets au lieu de 5 (Défis, Progrès, Nutrition, Paramètres) ; Sport et Réglages réunis dans **Paramètres** (Mes infos, Ma séance, rappel, apparence, données) ; « J'ai mal à… » monte en haut de Défis |
