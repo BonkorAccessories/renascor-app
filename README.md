@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td align="center"><img src="screenshots/10-naissance.png" alt="Panneau Mes infos : date de naissance choisie en faisant défiler 3 colonnes (jour, mois, année), sexe et taille" width="240"><br><b>Date de naissance</b></td>
-    <td></td>
+    <td align="center"><img src="screenshots/11-imc.png" alt="Carte Mon IMC : valeur en grand, règle en dégradé avec une bulle sur la valeur, et légende des zones de l'insuffisance pondérale à l'obésité morbide" width="240"><br><b>L'IMC</b></td>
     <td></td>
   </tr>
 </table>
