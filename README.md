@@ -85,6 +85,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 1.21.4 | 27 déc. 2026 | Rapport PDF corrigé : « Détail des séances » ne bloque plus la création quand un jour de repos a été validé, et les repos ne comptent plus comme des séances |
 | 1.21.3 | 26 déc. 2026 | Noms des aliments aussi en polonais : les 9 langues sont complètes |
 | 1.21.2 | 26 déc. 2026 | Noms des aliments aussi en néerlandais (il ne reste que le polonais) |
 | 1.21.1 | 26 déc. 2026 | La règle de l'IMC est aussi dans le rapport PDF, sous la courbe du poids |
