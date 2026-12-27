@@ -44,7 +44,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 | 🔥 **Défis** | **J'ai mal à…** tout en haut (les exercices qui forcent sur la zone sont remplacés par une version douce), **Mon programme** (plusieurs défis dans un même planning en couleurs), tes séances perso, puis les 9 défis seuls (Perte de poids, Musculation, Prise de masse, Abdos, Fessiers, Corps entier, Jambes, Bras, Dos), chacun en 3 niveaux. Grille des 30 jours avec les jours faits, les jours de repos et le jour à faire. |
 | 📊 **Progrès** | Jours d'affilée, nombre de séances, minutes et calories estimées, calendrier du mois avec un point de couleur par défi (touche un jour pour voir ses séances, son poids et le total de la semaine, ou supprimer une séance), suivi du poids avec sa courbe et ton IMC, et pour les femmes la carte **Mes règles** (début et fin, prochaines règles, ovulation, effet sur le poids). |
 | 🥗 **Nutrition** | Tes calories du jour selon ton objectif et le rythme choisi (perdre, garder ou prendre du poids), ta journée (assis, debout, physique) et les calories de tes séances ; tes repas (matin, midi, soir, collation) avec protéines, glucides et lipides, à choisir dans une liste de plus de 3 000 aliments. |
-| ⚙️ **Paramètres** | **Mes infos** (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille), **Ma séance** (ton objectif, ton matériel, la durée du repos, la voix du coach : femme, homme ou voix du téléphone, les bips), le rappel dans ton agenda (jours de sport seulement, jusqu'à la fin du défi), puis l'apparence : thème (auto, clair ou sombre), style complet de l'app choisi sur des mini-images (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), transparence du verre de la barre du bas, du titre et des panneaux (curseur), langue, **rapport PDF** (période et blocs au choix), sauvegarde et restauration de tes données, numéro de version tout en bas. |
+| ⚙️ **Paramètres** | **Mes infos** (date de naissance choisie en faisant défiler jour, mois, année ; sexe ; taille), **Ma séance** (ton objectif, ton matériel, le nombre de séries, la durée du repos, la voix du coach : femme, homme ou voix du téléphone, les bips), le rappel dans ton agenda (jours de sport seulement, jusqu'à la fin du défi), puis l'apparence : thème (auto, clair ou sombre), style complet de l'app choisi sur des mini-images (Énergique, Nuit OLED, Bauhaus, Bien-être lavande, Miami : couleurs, police et formes), transparence du verre de la barre du bas, du titre et des panneaux (curseur), langue, **rapport PDF** (période et blocs au choix), sauvegarde et restauration de tes données, numéro de version tout en bas. |
 
 ---
 
@@ -61,6 +61,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 - 🎯 **Objectif modifiable** à tout moment : le défi prioritaire et la suite du planning s'adaptent, les jours déjà faits restent
 - 📈 **Difficulté qui monte en douceur** jour après jour, avec un jour de repos tous les 4 jours
 - 🔄 **Changer de niveau sans perdre ses jours** : tu gardes ta progression
+- 🔁 **Séries** : 1 à 5 par exercice, au choix, avec un repos entre chaque ; l'appli te propose d'en ajouter ou d'en retirer selon tes réponses
 - ⏱️ **Séance guidée** : décompte « Prêt ? », minuterie ou compteur de répétitions, repos avec l'exercice suivant, pause, précédent, suivant
 - ➕ **+20 s de repos** quand tu en as besoin, et durée du repos réglable
 - 🔁 **Remplacer un exercice** par une variante plus facile ou plus dure
@@ -85,6 +86,7 @@ On passe de l'un à l'autre avec la barre du bas : 4 icônes sur une pilule en v
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **1.22** | 27 déc. 2026 | **Séries** : de 1 à 5 séries par exercice (3 au départ), à régler dans Paramètres → Ma séance ; « 3 × 10 » et durée recalculée avant la séance, un rond par série pendant l'exercice, repos entre les séries ; après 2 « Trop facile » ou 2 « Trop dur » de suite, l'appli propose une série de plus ou de moins |
 | 1.21.4 | 27 déc. 2026 | Rapport PDF corrigé : « Détail des séances » ne bloque plus la création quand un jour de repos a été validé, et les repos ne comptent plus comme des séances |
 | 1.21.3 | 26 déc. 2026 | Noms des aliments aussi en polonais : les 9 langues sont complètes |
 | 1.21.2 | 26 déc. 2026 | Noms des aliments aussi en néerlandais (il ne reste que le polonais) |
